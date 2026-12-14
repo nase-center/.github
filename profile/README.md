@@ -7,7 +7,11 @@
 <!-- ================================================= -->
 
 <p align="center">
-<img src="https://placehold.co/1200x300/174B3A/FFFFFF?text=NASEC+%7C+SCIENCE+%7C+AI+%7C+INNOVATION" width="100%" alt="NASEC Banner"/>
+  <img
+    src="https://raw.githubusercontent.com/nase-center/.github/main/assets/banner.png"
+    width="100%"
+    alt="NASEC Official Banner"
+  />
 </p>
 
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
