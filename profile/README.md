@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/nase-center/.github/main/assets/banner.gpeg"
+    src="https://raw.githubusercontent.com/nase-center/.github/main/assets/banner.jpeg"
     width="100%"
     alt="NASEC Official Banner"
   />
