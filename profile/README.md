@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/nase-center/.github/main/assets/banner.jpeg"
+    src="https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg"
     width="100%"
     alt="NASEC Official Banner"
   />
