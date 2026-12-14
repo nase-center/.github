@@ -9,7 +9,7 @@
 <p align="center">
   <img
     src="https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg"
-    width="50%"
+    width="20%"
     alt="NASEC Official Banner"
   />
 </p>
