@@ -10,7 +10,7 @@ html
 <div align="center">
   <div style="height: 45px; overflow: hidden;">
     <img
-      src="https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg"
+      src="assets/image_ce2babdb.jpg"
       width="160"
       alt="NASEC Official Logo"
     />
