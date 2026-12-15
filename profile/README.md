@@ -1,7 +1,7 @@
 <div align="center">
 
   <p align="center">
-    <img src="./assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
+    <img src="/assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
   </p>
 
   <h1>NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)</h1>
