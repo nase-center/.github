@@ -10,15 +10,15 @@
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
 
 <div align="center">
-
 ### Agricultural Artificial Intelligence Research
 *Advanced Computational Methods, Foundation Models & Scientific Innovation*
 
 <br>
-[![Organization](img.shields.io/badge/Organization-NASEC%20Kazakhstan-006400?style=flat-square)](https://nasec.kz)
-[![Domain](img.shields.io/badge/Domain-Agri--AI%20%26%20SciML-2E8B57?style=flat-square)](#)
-[![Focus](img.shields.io/badge/Focus-Foundation%20Models-1E90FF?style=flat-square)](#)
-[![Status](img.shields.io/badge/Status-Active%20Research-orange?style=flat-square)](#)
+
+[![Organization](https://shields.io)](https://nasec.kz)
+[![Domain](https://shields.io)](#)
+[![Focus](https://shields.io)](#)
+[![Status](https://shields.io)](#)
 
 <br>
 
@@ -27,6 +27,7 @@
 </div>
 
 ---
+
 
 ## 🎯 Research Mission
 
