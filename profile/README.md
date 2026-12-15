@@ -7,12 +7,7 @@
   <h1>NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)</h1>
   <h3>Computational Agricultural Science & Frontier Artificial Intelligence</h3>
 
-  <!-- Dynamic Typing SVG -->
-  <a href="#">
-    <img src="https://demolab.com." alt="Typing SVG" />
-  </a>
-  <br/>
-  <br/><br/>
+  
 
   <!-- Quick Navigation -->
   <a href="#-1-scientific-mission">🎯 Mission</a> •
