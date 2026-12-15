@@ -93,7 +93,7 @@ We actively collaborate with **AI research laboratories, computer science depart
 
 ### Collaborative Research Model
 
-| AI & Computer Science Laboratories | NASEC Research Network (Kazakhstan) |
+| AI & Computer Science Laboratories | NASEC Research Network |
 | :--- | :--- |
 | Foundation model architectures, SciML, PINNs, and Causal ML. | Domain-specific scientific hypotheses and agronomic expertise. |
 | High-performance computing, MLOps, and algorithmic innovation. | Multi-year field trial archives, soil/weather records, and genomic banks. |
@@ -111,10 +111,10 @@ We actively collaborate with **AI research laboratories, computer science depart
 
 To advance the scientific foundations of agricultural artificial intelligence through the integration of pretrained models, computational methodologies, mechanistic scientific knowledge, and experimental evidence.
 
-The long-term research vision is to contribute to the development of **generalizable**, **robust**, and **scientifically reliable** AI methodologies for complex agricultural systems, strengthening Kazakhstan's scientific capacity in next-generation computational agriculture.
+The long-term research vision is to contribute to the development of **generalizable**, **robust**, and **scientifically reliable** AI methodologies for complex agricultural systems, strengthening scientific capacity in next-generation computational agriculture.
 
 ---
 
 <div align="center">
-  <sub><b>National Agrarian Science and Education Center (NASEC) · Astana, Kazakhstan</b></sub>
+  <sub><b>National Agrarian Science and Education Center (NASEC)</b></sub>
 </div>
