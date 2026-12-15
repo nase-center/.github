@@ -6,13 +6,16 @@
 
 <!-- ================================================= -->
 
-<p align="center">
-  <img
-    src="https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg"
-    width="20%"
-    alt="NASEC Official Banner"
-  />
-</p>
+html
+<div align="center">
+  <div style="height: 45px; overflow: hidden;">
+    <img
+      src="https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg"
+      width="160"
+      alt="NASEC Official Logo"
+    />
+  </div>
+</div>
 
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
 
@@ -21,15 +24,11 @@
 # 🌾 Agricultural Artificial Intelligence Research
 ### Advanced Computational Methods, Foundation Models & Scientific Innovation
 
-<div align="center">
 
-# 🌾 Agricultural Artificial Intelligence Research
-### Advanced Computational Methods, Foundation Models & Scientific Innovation
-
-[![Organization](https://shields.io)](https://nasec.kz)
-[![Domain](https://shields.io)](#)
-[![Focus](https://shields.io)](#)
-[![Status](https://shields.io)](#)
+<a href="https://nasec.kz"><img src="https://shields.io" alt="Organization"></a>
+<img src="https://shields.io" alt="Domain">
+<img src="https://shields.io" alt="Focus">
+<img src="https://shields.io" alt="Status">
 
 *From Foundation Models to Reliable Agricultural Intelligence.*
 
