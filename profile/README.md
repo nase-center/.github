@@ -1,4 +1,3 @@
-
 <!-- ================================================= -->
 <!-- NASEC ORGANIZATION PROFILE                        -->
 <!-- National Agrarian Science and Education Center    -->
@@ -17,10 +16,10 @@
 
 <br>
 
-[![Organization](https://shields.io)](https://nasec.kz)
-[![Domain](https://shields.io)](#)
-[![Focus](https://shields.io)](#)
-[![Status](https://shields.io)](#)
+<a href="https://nasec.kz"><img src="https://shields.io" alt="Organization"></a>
+<img src="https://shields.io" alt="Domain">
+<img src="https://shields.io" alt="Focus">
+<img src="https://shields.io" alt="Status">
 
 <br>
 
