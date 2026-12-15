@@ -11,7 +11,6 @@
 
 <div align="center">
 
-<div align="center">
 
 # NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)
 ### Computational Agricultural Science & Frontier Artificial Intelligence
