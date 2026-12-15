@@ -1,10 +1,5 @@
-<!-- ================================================= -->
-<!-- NASEC ORGANIZATION PROFILE                        -->
-<!-- National Agrarian Science and Education Center    -->
-<!-- ================================================= -->
-
 <p align="center">
-  <img src="/assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
+  <img src="assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
 </p>
 
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
@@ -14,14 +9,14 @@
 <h3>Agricultural Artificial Intelligence Research</h3>
 <p><em>Advanced Computational Methods, Foundation Models &amp; Scientific Innovation</em></p>
 
+<p>
+  <code>Organization: <a href="https://nasec.kz">NASEC Kazakhstan</a></code> &nbsp;·&nbsp;
+  <code>Domain: Agri-AI &amp; SciML</code> &nbsp;·&nbsp;
+  <code>Focus: Foundation Models</code> &nbsp;·&nbsp;
+  <code>Status: Active Research</code>
+</p>
+
 <br>
-
-<a href="https://nasec.kz"><img src="img.shields.io/badge/Organization-NASEC%20Kazakhstan-006400?style=flat-square" alt="Organization"></a>
-<img src="img.shields.io/badge/Domain-Agri--AI%20%26%20SciML-2E8B57?style=flat-square" alt="Domain">
-<img src="img.shields.io/badge/Focus-Foundation%20Models-1E90FF?style=flat-square" alt="Focus">
-<img src="img.shields.io/badge/Status-Active%20Research-orange?style=flat-square" alt="Status">
-
-<br><br>
 
 <blockquote><strong>From Foundation Models to Reliable Agricultural Intelligence.</strong></blockquote>
 
