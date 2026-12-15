@@ -6,16 +6,10 @@
 
 <!-- ================================================= -->
 
-html
-<div align="center">
-  <div style="height: 45px; overflow: hidden;">
-    <img
-      src="assets/image_ce2babdb.jpg"
-      width="160"
-      alt="NASEC Official Logo"
-    />
-  </div>
-</div>
+<p align="center">
+  <img src="assets/nasec-logo.png" width="160" alt="NASEC Logo" />
+</p>
+
 
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
 
