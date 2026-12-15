@@ -176,12 +176,7 @@ NASEC welcomes collaboration with **Computer Science departments, AI research la
 
 ### 📬 Connect & Collaborate
 
-**National Agrarian Science and Education Center (NASEC)** • Astana, Kazakhstan  
-
-[![Website](https://shields.io)](#)
-[![Email](https://shields.io)](mailto:info@nasec.kz)
-[![GitHub](https://shields.io)](#)
-
+**National Agrarian Science and Education Center (NASEC)** 
 *From Agricultural Science to Trustworthy AI.*
 
 </div>
