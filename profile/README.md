@@ -21,6 +21,11 @@
 # 🌾 Agricultural Artificial Intelligence Research
 ### Advanced Computational Methods, Foundation Models & Scientific Innovation
 
+<div align="center">
+
+# 🌾 Agricultural Artificial Intelligence Research
+### Advanced Computational Methods, Foundation Models & Scientific Innovation
+
 [![Organization](https://shields.io)](https://nasec.kz)
 [![Domain](https://shields.io)](#)
 [![Focus](https://shields.io)](#)
@@ -29,6 +34,7 @@
 *From Foundation Models to Reliable Agricultural Intelligence.*
 
 </div>
+
 
 ---
 
