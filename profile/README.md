@@ -104,7 +104,7 @@ We invite **Computer Science departments, AI research institutes, Principal Inve
 
 ### Division of Scientific Expertise
 
-| Computer Science & AI Laboratories | NASEC Research Network (Kazakhstan) |
+| Computer Science & AI Laboratories | NASEC Research Network |
 | :--- | :--- |
 | Novel neural architectures (Foundation Models, PINNs, Neural Operators, GNNs). | Fundamental agronomic, genetic, and biophysical problem formulation. |
 | Algorithmic advances in Causal ML, Conformal Prediction, and Domain Adaptation. | Longitudinal multi-station field trials, soil-climate archives, and germplasm banks. |
