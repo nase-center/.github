@@ -159,6 +159,42 @@ NASEC welcomes collaboration with **Computer Science departments, AI research la
 
 ---
 
+---
+
+## 📦 Featured Research & Ecosystem
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕸️ <code>NASEC-AgroKG</code></h3>
+      <p>Formal agricultural ontologies (<b>RDF/OWL</b>), multi-relational knowledge graphs, and <b>SHACL</b> biophysical validation rules for neuro-symbolic AI and GraphRAG.</p>
+      <p><code>Status: Active Research</code> • <code>Format: Turtle / OWL / JSON-LD</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <code>Agro-OOD-Bench</code></h3>
+      <p>Empirical evaluation suite for testing spatial, cross-year, and extreme-climate generalization across continental and arid agroecosystems.</p>
+      <p><code>Status: In Development</code> • <code>Domain: SciML & Earth Observation</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📚 Citation
+
+If you use NASEC ontologies, benchmarks, or scientific frameworks in your research, please cite:
+
+```bibtex
+@misc{nasec2026agroai,
+  title        = {NASEC: Bridging Computational Agricultural Science and Frontier Artificial Intelligence},
+  author       = {{National Agrarian Science and Education Center (NASEC)}},
+  year         = {2026},
+  howpublished \(= {\url{https://github.com}},\)
+  note         = {Astana, Kazakhstan}
+}
+```
+
+
 <div align="center">
 
 ### 📬 Connect & Collaborate
