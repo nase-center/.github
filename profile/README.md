@@ -1,127 +1,187 @@
-<!-- ================================================= -->
-<!-- NASEC ORGANIZATION PROFILE                        -->
-<!-- National Agrarian Science and Education Center    -->
-<!-- ================================================= -->
-
-<p align="center">
-  <img src="/assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
-</p>
-
-<h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)</h1>
-
 <div align="center">
 
+  <p align="center">
+    <img src="./assets/image_ce2babdb.jpg" width="160" alt="NASEC Logo" />
+  </p>
 
-# NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)
-### Computational Agricultural Science & Frontier Artificial Intelligence
+  <h1>NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER (NASEC)</h1>
+  <h3>Computational Agricultural Science & Frontier Artificial Intelligence</h3>
 
-**Scientific Domain Expertise · Agricultural Knowledge Engineering · Scientific Machine Learning · Empirical AI Validation**
+  <!-- Dynamic Typing SVG -->
+  <a href="#">
+    <img src="https://demolab.com." alt="Typing SVG" />
+  </a>
 
-[![Institution](https://shields.io)](#)
-[![Domain](https://shields.io)](#)
-[![Focus](https://shields.io)](#)
-[![Testbed](https://shields.io)](#)
+  <br/>
 
-*From Agricultural Science to Trustworthy AI.*
+  <!-- Modern Badges -->
+  <img src="https://shields.io" alt="Institution" />
+  <img src="https://shields.io" alt="Domain" />
+  <img src="https://shields.io" alt="Focus" />
+  <img src="https://shields.io" alt="Testbed" />
+
+  <br/><br/>
+
+  <!-- Quick Navigation -->
+  <a href="#-1-scientific-mission">🎯 Mission</a> •
+  <a href="#-2-frontier-research-directions">🔬 Research Directions</a> •
+  <a href="#-3-target-agronomic--biological-systems">🌱 Target Systems</a> •
+  <a href="#%EF%B8%8F-4-scientific-validation--knowledge-verification">🛡️ Validation & AgroKG</a> •
+  <a href="#-5-academic-partnerships--joint-research">🤝 Partnerships</a>
 
 </div>
 
 ---
 
-## Bridging Agricultural Science and Frontier Artificial Intelligence
-
-**NASEC** provides the scientific domain expertise, verified agricultural knowledge, and empirical validation frameworks that enable AI research teams to develop more reliable, interpretable, and scientifically consistent agricultural intelligence.
+> **National Agrarian Science and Education Center (NASEC)** provides the scientific domain expertise, verified agricultural knowledge, and empirical validation frameworks that enable AI research teams to develop **reliable, interpretable, and scientifically consistent** agricultural intelligence.
 
 ---
 
-## 1. Scientific Mission
+## 🎯 1. Scientific Mission
 
-Agricultural systems operate across a complex, multiscale continuum of **Genotype × Environment × Management ($\text{G}\times\text{E}\times\text{M}$)**. Their biological, environmental, and management interactions create substantial challenges for AI generalization across geographic regions, growing seasons, climatic extremes, and agricultural systems.
+Agricultural systems operate across a complex, multiscale continuum of **Genotype × Environment × Management (G×E×M)**. Their biological, environmental, and management interactions create substantial challenges for AI generalization across geographic regions, growing seasons, climatic extremes, and agricultural systems.
 
-NASEC bridges fundamental agricultural science and frontier AI by integrating:
+```mermaid
+graph LR
+    A[🧬 Genotype] --> D((G × E × M<br/>Continuum))
+    B[🌍 Environment] --> D
+    C[🚜 Management] --> D
+    D --> E[🧠 Frontier AI & SciML]
+    E --> F[✅ Trustworthy Agro-Intelligence]
+    style D fill:#1B4332,stroke:#2EA043,stroke-width:2px,color:#fff
+    style E fill:#1D3557,stroke:#457B9D,stroke-width:2px,color:#fff
+    style F fill:#0F2027,stroke:#2EA043,stroke-width:2px,color:#fff
+```
 
-* **Scientific Domain Expertise:** Computational agronomy, quantitative genetics, plant physiology, soil science, and phytopathology.
-* **Agricultural Knowledge Engineering:** Formal ontologies, evidence-grounded knowledge graphs, and $\text{G}\times\text{E}\times\text{M}$ representations.
-* **Scientific Machine Learning (SciML):** Physics-informed learning, neural operators, and hybrid mechanistic–neural modelling.
-* **Causal & Uncertainty-Aware AI:** Causal inference, counterfactual reasoning, and uncertainty quantification.
-* **Empirical AI Validation:** Biophysical consistency auditing, domain generalization, and scientific benchmarking.
+**NASEC bridges fundamental agricultural science and frontier AI by integrating:**
 
-> **Research Testbed:** Kazakhstan's continental, semi-arid, and arid agroecosystems provide a high-variance research environment for investigating agricultural AI generalization under diverse and extreme environmental conditions.
+| Pillar | Core Capabilities |
+| :--- | :--- |
+| **🧬 Scientific Domain Expertise** | Computational agronomy, quantitative genetics, plant physiology, soil science, and phytopathology. |
+| **🕸️ Agricultural Knowledge Engineering** | Formal ontologies, evidence-grounded knowledge graphs, and G×E×M representations. |
+| **⚡ Scientific Machine Learning (SciML)** | Physics-informed learning, neural operators, and hybrid mechanistic–neural modelling. |
+| **🎲 Causal & Uncertainty-Aware AI** | Causal inference, counterfactual reasoning, and uncertainty quantification. |
+| **🛡️ Empirical AI Validation** | Biophysical consistency auditing, domain generalization, and scientific benchmarking. |
 
----
-
-## 2. Frontier Research Directions
-
-* **Agricultural Foundation Models & Representation Learning**
-* **Geospatial AI & Earth Observation**
-* **Generative Modelling & Data-Efficient Learning**
-* **Domain Generalization & Distribution Shift**
-* **Scientific & Physics-Informed Machine Learning**
-* **Causal & Statistical Machine Learning**
-* **Computational Genomics & Quantitative Phenotyping**
-* **Agroecosystem Modelling & Digital Twins**
-* **Trustworthy AI & Uncertainty Quantification**
-* **Agricultural Ontologies, Knowledge Graphs & Neuro-Symbolic Validation**
-
----
-
-## 3. Target Agronomic & Biological Systems
-
-Our scientific expertise spans five core biological and environmental pillars:
-
-1. **$\text{G}\times\text{E}\times\text{M}$ Interactions:** Genetic performance, environmental plasticity, and management effects.
-2. **Plant Physiology & Phenotyping:** Trait extraction, canopy architecture, and stress-response modelling.
-3. **Computational Plant Pathology:** Crop–pathogen–host interactions and phytosanitary dynamics.
-4. **Soil–Plant–Atmosphere Continuum:** Hydrological balance, evapotranspiration, and nutrient cycling.
-5. **Crop Growth & Yield Modelling:** Phenology, yield gap attribution, and climate resilience.
+> [!TIP]
+> **Unique Research Testbed:** Kazakhstan's continental, semi-arid, and arid agroecosystems provide a high-variance natural laboratory for investigating agricultural AI generalization under diverse and extreme environmental conditions.
 
 ---
 
-## 4. Scientific Validation & Knowledge Verification
+## 🔬 2. Frontier Research Directions
 
-NASEC develops domain-specific methodologies for evaluating the scientific reliability of agricultural AI systems. Our validation framework addresses:
-
-* Spatial and agroecological out-of-distribution (OOD) generalization
-* Cross-year and extreme-event robustness
-* Low-data adaptation and transferability
-* Biophysical and mechanistic consistency
-* Uncertainty calibration and OOD failure detection
-* Empirical verification and reproducible benchmarking
-
-### `NASEC-AgroKG`
-Through **`NASEC-AgroKG`**, we demonstrate formal agricultural ontologies, multi-relational knowledge graphs, **RDF/OWL** representations, and **SHACL-based** logical and biophysical auditing. These capabilities support scientifically grounded **LLMs**, **GraphRAG**, **GNNs**, and **neuro-symbolic** agricultural AI systems.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Foundation & Geospatial AI</h3>
+      <ul>
+        <li>Agricultural Foundation Models & Representation Learning</li>
+        <li>Geospatial AI & Earth Observation</li>
+        <li>Generative Modelling & Data-Efficient Learning</li>
+        <li>Domain Generalization & Distribution Shift</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚛️ Physics-Informed & Causal ML</h3>
+      <ul>
+        <li>Scientific & Physics-Informed Machine Learning (SciML)</li>
+        <li>Causal & Statistical Machine Learning</li>
+        <li>Agroecosystem Modelling & Digital Twins</li>
+        <li>Trustworthy AI & Uncertainty Quantification</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧬 Neuro-Symbolic & Computational Biology</h3>
+      <ul>
+        <li>Computational Genomics & Quantitative Phenotyping</li>
+        <li>Agricultural Ontologies, Knowledge Graphs & Neuro-Symbolic Validation</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 5. Academic Partnerships & Joint Research
+## 🌱 3. Target Agronomic & Biological Systems
 
-NASEC welcomes collaboration with Computer Science departments, AI research laboratories, universities, and interdisciplinary scientific institutions.
+<details open>
+<summary><b>Click to explore our 5 core biological & environmental focus areas</b></summary>
+<br/>
 
-### Division of Scientific Expertise
+1. **🧬 G×E×M Interactions** — Genetic performance, environmental plasticity, and management effects.
+2. **🌿 Plant Physiology & Phenotyping** — Trait extraction, canopy architecture, and stress-response modelling.
+3. **🦠 Computational Plant Pathology** — Crop–pathogen–host interactions and phytosanitary dynamics.
+4. **💧 Soil–Plant–Atmosphere Continuum** — Hydrological balance, evapotranspiration, and nutrient cycling.
+5. **🌾 Crop Growth & Yield Modelling** — Phenology, yield gap attribution, and climate resilience.
 
-| AI & Computer Science Partners | NASEC |
+</details>
+
+---
+
+## 🛡️ 4. Scientific Validation & Knowledge Verification
+
+NASEC develops domain-specific methodologies for evaluating the scientific reliability of agricultural AI systems:
+
+- [x] **Spatial & Agroecological OOD Generalization** — Testing models across unseen climatic zones.
+- [x] **Cross-Year & Extreme-Event Robustness** — Stress-testing against droughts, heatwaves, and anomalies.
+- [x] **Low-Data Adaptation & Transferability** — Few-shot performance in data-scarce regions.
+- [x] **Biophysical & Mechanistic Consistency** — Ensuring predictions obey laws of mass and energy conservation.
+- [x] **Uncertainty Calibration & OOD Detection** — Quantifying epistemic and aleatoric risks.
+- [x] **Empirical Verification & Reproducible Benchmarking** — Standardized, open scientific evaluation.
+
+### 🧠 `NASEC-AgroKG` (Neuro-Symbolic Stack)
+Through **`NASEC-AgroKG`**, we demonstrate formal agricultural ontologies, multi-relational knowledge graphs, **RDF/OWL** representations, and **SHACL-based** logical and biophysical auditing.
+
+```text
+[Raw Agronomic Data & Literature] 
+        │
+        ▼
+[RDF / OWL Formal Ontologies] ──► [NASEC-AgroKG] ──► [SHACL Biophysical Auditing]
+                                        │
+        ┌───────────────────────────────┼───────────────────────────────┐
+        ▼                               ▼                               ▼
+[Scientifically Grounded LLMs]    [GraphRAG & GNNs]       [Neuro-Symbolic Agricultural AI]
+```
+
+---
+
+## 🤝 5. Academic Partnerships & Joint Research
+
+NASEC welcomes collaboration with **Computer Science departments, AI research laboratories, universities, and interdisciplinary scientific institutions**.
+
+### ⚖️ Division of Scientific Expertise
+
+| 🤖 AI & Computer Science Partners | 🌾 NASEC |
 | :--- | :--- |
 | Foundation Models, LLMs, GNNs, and neural architectures | Agricultural domain expertise and scientific problem formulation |
 | PINNs, Neural Operators, and causal ML algorithms | Biophysical knowledge and mechanistic modelling |
 | GraphRAG, multimodal reasoning, and computational pipelines | Agricultural ontologies and evidence-grounded knowledge graphs |
 | Algorithm development and model optimization | Empirical interpretation, scientific validation, and benchmarking |
 
-### What NASEC Offers Research Partners
-* Agricultural scientific expertise and problem formulation
-* Knowledge engineering and domain-specific ontologies
-* Scientific validation and biophysical constraint auditing
-* Agricultural data interpretation and experimental research support
-* Joint publications, research proposals, and collaborative projects
+### 🎁 What NASEC Offers Research Partners
+* **Domain Formulation:** Agricultural scientific expertise and problem formulation.
+* **Knowledge Engineering:** Domain-specific ontologies and `NASEC-AgroKG` schemas.
+* **Validation:** Scientific validation and biophysical constraint auditing.
+* **Field & Lab Support:** Agricultural data interpretation and experimental research support.
+* **Co-Authorship:** Joint publications, international grant proposals, and collaborative projects.
 
+> [!IMPORTANT]
 > **Our Collaboration Principle:** AI laboratories bring algorithmic innovation. NASEC brings agricultural science, domain expertise, and scientific validation. Together, we advance the foundations of trustworthy agricultural intelligence.
 
 ---
 
-## Contact & Collaboration
+<div align="center">
 
-Interested in joint benchmarks, `NASEC-AgroKG` integration, or interdisciplinary research proposals? 
+### 📬 Connect & Collaborate
 
-* **Institution:** National Agrarian Science and Education Center (NASEC), Astana, Kazakhstan
-* **Website:** `[Add Official URL]`
-* **Research Inquiries:** `[Add Contact Email]`
+**National Agrarian Science and Education Center (NASEC)** • Astana, Kazakhstan  
 
+[![Website](https://shields.io)](#)
+[![Email](https://shields.io)](mailto:info@nasec.kz)
+[![GitHub](https://shields.io)](#)
+
+*From Agricultural Science to Trustworthy AI.*
+
+</div>
