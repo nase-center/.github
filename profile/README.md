@@ -14,12 +14,7 @@
 
   <br/>
 
-  <!-- Modern Badges -->
-  <img src="https://shields.io" alt="Institution" />
-  <img src="https://shields.io" alt="Domain" />
-  <img src="https://shields.io" alt="Focus" />
-  <img src="https://shields.io" alt="Testbed" />
-
+  
   <br/><br/>
 
   <!-- Quick Navigation -->
