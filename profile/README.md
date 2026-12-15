@@ -10,23 +10,25 @@
 <h1 align="center">NATIONAL AGRARIAN SCIENCE AND EDUCATION CENTER</h1>
 
 <div align="center">
-### Agricultural Artificial Intelligence Research
-*Advanced Computational Methods, Foundation Models & Scientific Innovation*
+
+<h3>Agricultural Artificial Intelligence Research</h3>
+<p><em>Advanced Computational Methods, Foundation Models &amp; Scientific Innovation</em></p>
 
 <br>
 
-[![Organization](img.shields.io/badge/Organization-NASEC%20Kazakhstan-006400?style=flat-square)](https://nasec.kz)
-[![Domain](img.shields.io/badge/Domain-Agri--AI%20%26%20SciML-2E8B57?style=flat-square)](#)
-[![Focus](img.shields.io/badge/Focus-Foundation%20Models-1E90FF?style=flat-square)](#)
-[![Status](img.shields.io/badge/Status-Active%20Research-orange?style=flat-square)](#)
+<a href="https://nasec.kz"><img src="img.shields.io/badge/Organization-NASEC%20Kazakhstan-006400?style=flat-square" alt="Organization"></a>
+<img src="img.shields.io/badge/Domain-Agri--AI%20%26%20SciML-2E8B57?style=flat-square" alt="Domain">
+<img src="img.shields.io/badge/Focus-Foundation%20Models-1E90FF?style=flat-square" alt="Focus">
+<img src="img.shields.io/badge/Status-Active%20Research-orange?style=flat-square" alt="Status">
 
-<br>
+<br><br>
 
-> **From Foundation Models to Reliable Agricultural Intelligence.**
+<blockquote><strong>From Foundation Models to Reliable Agricultural Intelligence.</strong></blockquote>
 
 </div>
 
----
+<hr>
+
 ## 🎯 Research Mission
 
 Advancing agricultural science through the integration of **artificial intelligence**, **foundation models**, **computational intelligence**, and **interdisciplinary scientific methodologies**.
