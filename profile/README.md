@@ -11,10 +11,7 @@
   <a href="#">
     <img src="https://demolab.com." alt="Typing SVG" />
   </a>
-
   <br/>
-
-  
   <br/><br/>
 
   <!-- Quick Navigation -->
